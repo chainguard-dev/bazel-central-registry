@@ -7,3 +7,6 @@ permissions:
   attestations: write
   contents: write
   pull_requests: write
+  # The publish branch is cut from bazelbuild/bazel-central-registry main,
+  # which carries workflow changes this fork does not have.
+  workflows: write
