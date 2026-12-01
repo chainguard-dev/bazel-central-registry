@@ -4,7 +4,6 @@ claim_pattern:
   workflow_ref: chainguard-dev/rules_apko/.github/workflows/release.yaml@refs/heads/main
 
 permissions:
-  attestations: write
   contents: write
   pull_requests: write
   # The publish branch is cut from bazelbuild/bazel-central-registry main,
